@@ -47,7 +47,19 @@ $posts = Post::query()
     ->get();
 ```
 
-You can find all the available filters here: [Available filters](available-filters.md).
+You can find all the available filters here: 
+
+| Type | Class |
+| --- | --- |
+| Post | `Dbout\WpOrm\Taps\Post\IsAuthorTap` |
+| | `Dbout\WpOrm\Taps\Post\IsPingStatusTap` |
+| | `Dbout\WpOrm\Taps\Post\IsPostTypeTap` | 
+| | `Dbout\WpOrm\Taps\Post\IsStatusTap` |
+| Attachment | `Dbout\WpOrm\Taps\Attachment\IsMimeTypeTap` |
+| Comment | `Dbout\WpOrm\Taps\Comment\IsApprovedTap` |
+| | `Dbout\WpOrm\Taps\Comment\IsCommentTypeTap` |
+| | `Dbout\WpOrm\Taps\Comment\IsUserTap` |
+| Option | `Dbout\WpOrm\Taps\Option\IsAutoloadTap`
 
 ## With query builder
 
