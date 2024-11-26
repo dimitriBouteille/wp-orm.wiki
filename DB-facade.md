@@ -9,7 +9,7 @@ use Illuminate\Support\Facades\Facade;
 
 $container = new Container();
 $container->instance('db', Database::getInstance());
-Facade::setFacadeApplication( $container );
+Facade::setFacadeApplication($container);
 ```
 
 You can now use the `DB` facade without any problems :
