@@ -58,9 +58,6 @@ use Dbout\WpOrm\Models\Post;
 
 class User extends Post
 {
-    /**
-     * @inheritDoc
-     */
     protected function metaCasts(): array
     {
         return [
@@ -75,6 +72,21 @@ After defining the cast, the `is_admin` meta will always be cast to a boolean wh
 ```php
 $user = App\Models\User::find(1);
 $isAdmin = $user->getMetaValue('is_admin');
+```
+
+If you want, you can also use `$metaCasts` :
+
+```php
+namespace App\Models;
+
+use Dbout\WpOrm\Models\Post;
+
+class User extends Post
+{
+    protected $casts = [        
+        'is_admin' => 'boolean',
+    ];
+}
 ```
 
 > [!WARNING]
